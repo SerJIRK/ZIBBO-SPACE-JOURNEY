@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZIBBO: SPACE JOURNEY v2.2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="gameCanvas" width="960" height="540" aria-label="ZIBBO: SPACE JOURNEY"></canvas>
+
+    <div id="hud" class="glass">
+      <div class="hud-left">
+        <div id="hudLevel">G1-1</div>
+        <div id="hudTime">60</div>
+      </div>
+      <div class="hud-right">
+        <div id="hudLives">Lives: 3</div>
+        <div id="hudStars">Stars: 0</div>
+      </div>
+    </div>
+
+    <div id="language" class="panel glass hidden">
+      <h2 data-i18n="LANGUAGE">Language</h2>
+      <div class="lang-grid">
+        <button class="btn btn-flag" data-lang="EN">EN</button>
+        <button class="btn btn-flag" data-lang="RU">RU</button>
+        <button class="btn btn-flag" data-lang="ES">ES</button>
+        <button class="btn btn-flag" data-lang="DE">DE</button>
+        <button class="btn btn-flag" data-lang="FR">FR</button>
+        <button class="btn btn-flag" data-lang="ZH">ZH</button>
+      </div>
+    </div>
+
+    <div id="menu" class="panel glass">
+      <h1 class="logo" data-i18n="GAME_TITLE">ZIBBO: SPACE JOURNEY</h1>
+      <div class="panel-buttons">
+        <button id="btnNew" class="btn" data-i18n="NEW_GAME">NEW GAME</button>
+        <button id="btnContinue" class="btn" data-i18n="CONTINUE">CONTINUE</button>
+        <button id="btnShop" class="btn" data-i18n="SHOP">SHOP</button>
+        <button id="btnMusic" class="btn" data-i18n="MUSIC_ON">Music ON</button>
+      </div>
+    </div>
+
+    <div id="pause" class="panel glass hidden">
+      <h2 data-i18n="PAUSED">PAUSED</h2>
+      <div class="panel-buttons">
+        <button id="btnResume" class="btn" data-i18n="RESUME">RESUME</button>
+        <button id="btnPauseMenu" class="btn" data-i18n="MAIN_MENU">MAIN MENU</button>
+      </div>
+    </div>
+
+    <div id="crashed" class="panel glass hidden">
+      <h2 data-i18n="CRASHED">CRASHED</h2>
+      <div class="score-block">
+        <div data-i18n="SCORE">Score</div>
+        <div id="scoreValue">0</div>
+        <div id="bestBadge" class="badge hidden" data-i18n="NEW_BEST">New Best!</div>
+      </div>
+      <div class="panel-buttons">
+        <button id="btnRestart" class="btn" data-i18n="RESTART">RESTART</button>
+        <button id="btnCrashMenu" class="btn" data-i18n="MAIN_MENU">MAIN MENU</button>
+      </div>
+    </div>
+
+    <div id="levelDone" class="panel glass hidden">
+      <h2 data-i18n="LEVEL_DONE">LEVEL DONE</h2>
+      <div class="panel-buttons">
+        <button id="btnNext" class="btn" data-i18n="CONTINUE">CONTINUE</button>
+        <button id="btnLevelMenu" class="btn" data-i18n="MAIN_MENU">MAIN MENU</button>
+      </div>
+    </div>
+
+    <div id="congrats" class="panel glass hidden">
+      <h2 data-i18n="CONGRATULATION">CONGRATULATIONS!</h2>
+      <div class="panel-buttons">
+        <button id="btnCongratsMenu" class="btn" data-i18n="MAIN_MENU">MAIN MENU</button>
+      </div>
+    </div>
+
+    <div id="shop" class="panel glass hidden">
+      <h2 data-i18n="SHOP">SHOP</h2>
+      <div id="shopStars" class="shop-stars">Stars: 0</div>
+      <div class="shop-section">
+        <div class="shop-title" data-i18n="EXTRA_LIVES">Extra Lives</div>
+        <div id="shopLives"></div>
+      </div>
+      <div class="shop-section">
+        <div class="shop-title" data-i18n="UFO_MODELS">UFO Models</div>
+        <div id="shopUfos"></div>
+      </div>
+      <div class="panel-buttons">
+        <button id="btnShopClose" class="btn" data-i18n="MAIN_MENU">MAIN MENU</button>
+      </div>
+    </div>
+
+    <button id="btnPause" class="btn btn-float" title="Pause">II</button>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
